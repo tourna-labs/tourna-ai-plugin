@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tourna-labs/tourna-travel",
+  "title": "Tourna",
+  "description": "Search Tourna verified local guides, private tours, social activities, and curated attractions worldwide.",
+  "version": "0.1.0",
+  "websiteUrl": "https://tourna.io",
+  "repository": {
+    "url": "https://github.com/tourna-labs/tourna-ai-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/tourna-labs/tourna-ai-plugin/main/assets/icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tourna.io/mcp"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tourna": {
+      "type": "http",
+      "url": "https://mcp.tourna.io/mcp"
+    }
+  }
+}

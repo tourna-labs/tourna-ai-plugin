@@ -1,0 +1,9 @@
+{
+  "id": "tourna-travel",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "categories": ["integrations"]
+}

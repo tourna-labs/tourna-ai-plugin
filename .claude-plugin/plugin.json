@@ -1,0 +1,22 @@
+{
+  "name": "tourna-travel",
+  "version": "0.1.0",
+  "description": "Search Tourna verified local guides, private tours, social activities, and curated attractions worldwide.",
+  "author": {
+    "name": "Tourna",
+    "url": "https://tourna.io"
+  },
+  "homepage": "https://tourna.io",
+  "repository": "https://github.com/tourna-labs/tourna-ai-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "travel",
+    "guides",
+    "private-tours",
+    "activities",
+    "attractions",
+    "local-experiences",
+    "tourna",
+    "mcp"
+  ]
+}

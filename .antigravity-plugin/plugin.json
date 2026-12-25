@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tourna-travel",
+  "displayName": "Tourna",
+  "version": "0.1.0",
+  "description": "Search Tourna verified local guides, private tours, social activities, and curated attractions worldwide.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Find a verified Chinese-speaking local guide in Phuket for a family trip",
+    "Recommend private island-hopping day tours in Phuket under $150",
+    "What local activities or social events are open for registration in Bangkok?",
+    "Show me top attractions and local guides in Tokyo",
+    "Compare top-rated private tours in Singapore for a 1-day layover"
+  ],
+  "author": {
+    "name": "Tourna",
+    "url": "https://tourna.io"
+  },
+  "homepage": "https://tourna.io",
+  "repository": "https://github.com/tourna-labs/tourna-ai-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "travel",
+    "guides",
+    "private-tours",
+    "activities",
+    "attractions",
+    "local-experiences",
+    "tourna",
+    "mcp"
+  ]
+}

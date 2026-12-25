@@ -1,0 +1,17 @@
+name: Verify Plugin Manifests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify manifests, skill, and icon consistency
+        run: node scripts/verify-manifests.mjs

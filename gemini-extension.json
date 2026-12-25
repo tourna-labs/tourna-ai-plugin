@@ -1,0 +1,10 @@
+{
+  "name": "tourna-travel",
+  "version": "0.1.0",
+  "description": "Search Tourna verified local guides, private tours, social activities, and curated attractions worldwide.",
+  "mcpServers": {
+    "tourna": {
+      "httpUrl": "https://mcp.tourna.io/mcp"
+    }
+  }
+}
